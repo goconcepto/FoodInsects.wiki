@@ -3,7 +3,7 @@ Para los tenebrios:
 
 Pasa por 4 etapas en toda su vida:
 
-Huevo.
+Huevo
 Larva
 Pupa
 Escarabajo
