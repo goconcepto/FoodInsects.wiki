@@ -11,6 +11,6 @@ Las granjas de insectos están enfocadas mas directamente a negocios como la acu
 Se destacan tres insectos por su alta demanda:
 
 * [Gusano de la harina o Tenebrio](https://github.com/goconcepto/)
-* [Gryllus Assimilis](hkhkjhkhkj)
-●	Zophoba Morio.
+* [Gryllus Assimilis](https://github.com/goconcepto/FoodInsects/wiki/Gryllus-Assimilis)
+* Zophoba Morio.
 
