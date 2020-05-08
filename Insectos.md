@@ -10,7 +10,7 @@ Para consumo la presentación ideal sera en polvo, deshidratado y congelados. la
 Las granjas de insectos están enfocadas mas directamente a negocios como la acuicultura y la avicultura.
 Se destacan tres insectos por su alta demanda:
 
-* [Gusano de la harina o Tenebrio](https://github.com/goconcepto/)
+* [Gusano de la harina o Tenebrio](https://github.com/goconcepto/FoodInsects/wiki/Tenebrio-o-gusano-de-la-harina)
 * [Gryllus Assimilis](https://github.com/goconcepto/FoodInsects/wiki/Gryllus-Assimilis)
 * Zophoba Morio.
 
