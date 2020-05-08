@@ -1,7 +1,7 @@
-## Ciclo de vida del Gusano tenebrio o gusano de la harina
+## Ciclo de vida del Tenebrio o gusano de la harina
 
 
-El gusano pasa por 4 etapas en toda su vida:
+El gusano de la harina pasa por 4 etapas en toda su vida:
 
 * Huevo
 * Larva
