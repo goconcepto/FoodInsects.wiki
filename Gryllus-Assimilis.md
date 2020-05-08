@@ -12,7 +12,9 @@ El tiempo en el que podemos cultivar los grillos oscila entre los 38 a 45 días.
 
 ![Ciclo de vida del gryllus assimilis](https://www.proteinsecta.es/wp-content/uploads/ciclo-vida-gryllus-assimilis.png)
 
-## Alimentacion de los grillos
+La crianza de grillos se realiza en cajas, se pueden utilizar contenedores entre 30 a 50 litros. Cada uno con funciones diferentes: un cajón para que crezcan y el segundo, para la incubación de huevos.
+
+## Alimentación de los grillos
 
 También se alimentan con diferentes harinas: de soya, de habas, de arroz, de cebada y de maíz. Renovación del agua dispuesta en un recipiente con una esponja húmeda.
 Los insectos se alimentan a base de desperdicios orgánicos frescos y en buen estado. 
