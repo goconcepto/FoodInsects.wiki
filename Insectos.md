@@ -17,3 +17,13 @@ Se destacan tres insectos por su alta demanda:
 
 
 
+
+
+
+
+
+
+## Empresas y startups de comida de insectos
+
+A continuacion enlistare a empresas prometedoras con el tema del que tratamos en esta wiki:
+* https://cric.tech/
