@@ -1,10 +1,9 @@
 ## Propiedades de beneficios
 
-Las beneficios al medio ambiente y al ser humano de los grillos son:
-●100 veces menos metano
-●Contienen 2 veces mas proteína que la carne de res.
-●Contienen 1.6 veces mas calcio que la leche.
-●Contienen 2 veces mas hierro que la espinaca.
+Las beneficios al medio ambiente derivados de la produccion de grillos son:
+
+Esta imagen es tomada de: CRIC.TECH
+![Cric.tech](https://i2.wp.com/cric.tech/wp-content/uploads/2018/09/3.png?fit=1080%2C1080&ssl=1)
 
 ## Tiempo de cultivo
 
