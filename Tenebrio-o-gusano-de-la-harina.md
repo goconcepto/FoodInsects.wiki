@@ -1,3 +1,14 @@
+# contenidos 
+1. Harina de larva
+2. Ciclo de vida del tenebrio o gusano de la harina
+
+
+
+## Harina de larva
+Para la fabricación de harina se emplean larvas de insectos que realizan metamorfosis completa.
+Es por tanto que la fase en la que podremos aprovechar al máximo las propiedades alimenticias del tenebrio es en su estado de larva, en la cual tendrá mas nutrientes por que los necesita para superar la siguiente fase(pupa), si bien el estado adulto no nos interesa si es necesario por que es en esta etapa que el insecto pondrá huevos para que crezcan nuevas larvas.
+
+
 ## Ciclo de vida del Tenebrio o gusano de la harina
 
 
