@@ -28,3 +28,4 @@ Se destacan tres insectos por su alta demanda:
 A continuacion enlistare a empresas prometedoras con el tema del que tratamos en esta wiki:
 * https://cric.tech/
 * https://proteinsecta.es/
+* https://www.insectosvivos.com/
