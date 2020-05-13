@@ -18,6 +18,8 @@ La crianza de grillos se realiza en cajas, se pueden utilizar contenedores entre
 También se alimentan con diferentes harinas: de soya, de habas, de arroz, de cebada y de maíz. Renovación del agua dispuesta en un recipiente con una esponja húmeda.
 Los insectos se alimentan a base de desperdicios orgánicos frescos y en buen estado. 
 
+![](https://www.proteinsecta.es/wp-content/uploads/tabla-harina-grillos.jpg)
+
 ## Riesgos para la salud humana
 
 El abono del grillo no es perjudicial para la salud del ser humano y se puede comercializar.
