@@ -29,3 +29,14 @@ A continuacion enlistare a empresas prometedoras con el tema del que tratamos en
 * https://cric.tech/
 * https://proteinsecta.es/
 * https://www.insectosvivos.com/
+
+A nivel mundial estas empresas están aprovechando la entomologia a nivel comercial:
+
+Canadá. Enterrafeed
+EE.UU. Enviroflight
+Sudáfrica. Agriprotein
+Bélgica. ProtiFarm
+Holanda. Protix
+España. Bioflytech
+Inglaterra. Entocycle
+China. Gzunique
