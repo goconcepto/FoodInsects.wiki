@@ -15,7 +15,8 @@ La crianza de grillos se realiza en cajas, se pueden utilizar contenedores entre
 
 ## Alimentación de los grillos
 
-También se alimentan con diferentes harinas: de soya, de habas, de arroz, de cebada y de maíz. Renovación del agua dispuesta en un recipiente con una esponja húmeda.
+También se alimentan con diferentes harinas: de soya, de habas, de arroz, de cebada y de maíz. Alimentos secos: semillas de girasol, calabazas, almendras y nueces sin sal, salvado de trigo, mostaza. Deben estar libres de germenes y patogenos. Tambien alimentos para pollo con 21% de proteina desde que eclosionan hasta pasado 20 dias, despues una mezcla de 21% de proteina y 14% de proteina. Unos dias antes de la recoleccion alimentarlos con vegetales y fruta fresca. 
+Renovación del agua dispuesta en un recipiente con una esponja húmeda o tambien disponer la agua en un bebedero para pollos de poca profundidad y facil acceso. En el fondo del bebedero colocar una esponja para evitar que los grillos se ahoguen.
 Los insectos se alimentan a base de desperdicios orgánicos frescos y en buen estado. 
 
 ![](https://www.proteinsecta.es/wp-content/uploads/tabla-harina-grillos.jpg)
