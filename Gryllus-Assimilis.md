@@ -19,7 +19,7 @@ La crianza de grillos se realiza en cajas, se pueden utilizar contenedores entre
 ## Area de incubacion
 Contenedores de crianza -Suministro de agua potable - Area de procesamiento - Manejo de residuos.
 
-##Nivel de bienestar:
+## Nivel de bienestar:
 El nivel de bienestar se pueden garantizar cumpliendo un buen estado de los siguientes indicadores:
 -Alimentos - Espacio - Salud - Capacitacion al personal encargado.
 
