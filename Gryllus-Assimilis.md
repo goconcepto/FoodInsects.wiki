@@ -5,6 +5,9 @@ Las beneficios al medio ambiente derivados de la produccion de grillos son:
 Esta imagen es tomada de: CRIC.TECH
 ![Cric.tech](https://i2.wp.com/cric.tech/wp-content/uploads/2018/09/3.png?fit=1080%2C1080&ssl=1)
 
+## Temperatura de cultivo.
+Los grillos se deben desarrollar en una temperatura de 28 a 30 grados celsius. 
+
 ## Tiempo de cultivo
 
 El tiempo en el que podemos cultivar los grillos oscila entre los 38 a 45 días.
@@ -12,6 +15,25 @@ El tiempo en el que podemos cultivar los grillos oscila entre los 38 a 45 días.
 ![Ciclo de vida del gryllus assimilis](https://www.proteinsecta.es/wp-content/uploads/ciclo-vida-gryllus-assimilis.png)
 
 La crianza de grillos se realiza en cajas, se pueden utilizar contenedores entre 30 a 50 litros. Cada uno con funciones diferentes: un cajón para que crezcan y el segundo, para la incubación de huevos.
+
+## Area de incubacion
+Contenedores de crianza -Suministro de agua potable - Area de procesamiento - Manejo de residuos.
+
+##Nivel de bienestar:
+El nivel de bienestar se pueden garantizar cumpliendo un buen estado de los siguientes indicadores:
+-Alimentos - Espacio - Salud - Capacitacion al personal encargado.
+
+Ademas de tenerse en cuenta a considerar:
+-Condiciones del terreno.
+-Volumen de produccion.
+-Planes de expansion
+-Necesidades higienicas
+-Manejo de desechos.
+-Materiales disponibles.
+-Abasto de agua.
+-Proteccion contra depredadores.
+
+Tambien elaborar manuales de procesos de limpieza para seguridad e inocuidad.
 
 ## Alimentación de los grillos
 
