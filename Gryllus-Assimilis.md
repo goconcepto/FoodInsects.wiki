@@ -51,5 +51,5 @@ A esto se le conoce como BioConversión de residuos a través de algunas especie
 Esto entra en las políticas de economía circular, con la economía circular se busca “cerrar el círculo”. 
  > Nutriinsectos
 
-![Cric.tech](https://co.pinterest.com/pin/702280135638164850/)
-![Cric.tech](https://co.pinterest.com/pin/702280135638164871/)
+![Cric.tech](https://i.pinimg.com/originals/5a/ff/78/5aff787b8df230e4974a403d10472b69.jpg)
+![Cric.tech](https://i.pinimg.com/originals/79/32/a1/7932a1dca00778a8f7ae629e3206b457.jpg)
