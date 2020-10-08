@@ -16,6 +16,7 @@ El tiempo en el que podemos cultivar los grillos oscila entre los 38 a 45 días.
 
 La crianza de grillos se realiza en cajas, se pueden utilizar contenedores entre 30 a 50 litros. Cada uno con funciones diferentes: un cajón para que crezcan y el segundo, para la incubación de huevos.
 
+
 ## Area de incubacion
 Contenedores de crianza -Suministro de agua potable - Area de procesamiento - Manejo de residuos.
 
