@@ -50,3 +50,6 @@ El abono del grillo no es perjudicial para la salud del ser humano y se puede co
 A esto se le conoce como BioConversión de residuos a través de algunas especies de insectos.
 Esto entra en las políticas de economía circular, con la economía circular se busca “cerrar el círculo”. 
  > Nutriinsectos
+
+![Cric.tech](https://co.pinterest.com/pin/702280135638164850/)
+![Cric.tech](https://co.pinterest.com/pin/702280135638164871/)
